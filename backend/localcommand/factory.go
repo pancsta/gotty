@@ -4,7 +4,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/sorenisanerd/gotty/server"
+	"github.com/pancsta/gotty/server"
 )
 
 type Options struct {

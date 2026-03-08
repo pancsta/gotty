@@ -1,4 +1,4 @@
-module github.com/sorenisanerd/gotty
+module github.com/pancsta/gotty
 
 go 1.23
 

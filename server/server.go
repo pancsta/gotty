@@ -19,10 +19,10 @@ import (
 	"github.com/gorilla/websocket"
 	"github.com/pkg/errors"
 
-	"github.com/sorenisanerd/gotty/bindata"
-	"github.com/sorenisanerd/gotty/pkg/homedir"
-	"github.com/sorenisanerd/gotty/pkg/randomstring"
-	"github.com/sorenisanerd/gotty/webtty"
+	"github.com/pancsta/gotty/bindata"
+	"github.com/pancsta/gotty/pkg/homedir"
+	"github.com/pancsta/gotty/pkg/randomstring"
+	"github.com/pancsta/gotty/webtty"
 )
 
 // Server provides a webtty HTTP endpoint.
